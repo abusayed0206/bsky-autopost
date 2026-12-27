@@ -8,10 +8,10 @@ Automated scripts to fetch and post beautiful wallpapers and Bangla date images 
 | Stat | Value |
 |------|-------|
 | 🔗 Profile | [sayed.app](https://bsky.app/profile/sayed.app) |
-| 📝 Posts | 6,085 |
+| 📝 Posts | 6,100 |
 | 👥 Followers | 96 |
 | 👤 Following | 9 |
-| 🕒 Last Updated | 2026-12-26 05:35 UTC |
+| 🕒 Last Updated | 2026-12-27 05:26 UTC |
 <!-- BSKY-STATS:END -->
 
 ## 📜 Scripts
